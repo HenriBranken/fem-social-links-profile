@@ -32,7 +32,8 @@ Users should be able to:
 - Semantic HTML5 markup
 - SCSS
 - CSS custom properties
-- Design tokens stored in a separate `tokens.scss` file
+- Design tokens stored in a separate `_tokens.scss` partial
+- Modular SCSS partials for reset, base, and card styles
 - Flexbox
 - CSS Grid
 - Mobile-first workflow
@@ -40,7 +41,7 @@ Users should be able to:
 
 ### What I learned
 
-I started with a rough draft, replaced the default avatar with my own profile image, and then spent time extracting repeated values into a dedicated `tokens.scss` file. That last refactor helped me stop treating spacing, sizing, border radii, and font sizes like isolated one-off decisions.
+Looking back at the commit history, this project developed in a few clear stages. I started with a rough draft, replaced the default avatar with my own profile image, added a proper screenshot to the README, and then spent time extracting repeated values into a dedicated `_tokens.scss` file. Later on, I cleaned that up further by tokenizing font weights and reorganizing the styling into a more modular Sass structure.
 
 I also got more comfortable with a few CSS techniques while polishing the card:
 
@@ -48,12 +49,13 @@ I also got more comfortable with a few CSS techniques while polishing the card:
 - creating gradient text with `background-clip: text` and transparent text fill
 - using `filter: grayscale()` to soften the avatar styling
 - making the card layout more deliberate by standardizing repeated values into tokens
+- splitting a growing stylesheet into `_base.scss` and `_card.scss` partials to make it easier to read and maintain
 
 ```scss
 :root {
   --space-4: 1rem;
   --size-card-max: 22.5rem;
-  --radius-md: 0.5rem;
+  --font-weight-bold: 700;
 }
 
 .portfolio_card {
@@ -70,6 +72,7 @@ In future projects, I want to:
 - define my spacing and type scale earlier instead of cleaning it up later
 - get more confident choosing consistent sizes without relying on trial and error
 - keep improving responsive sizing and media query decisions
+- get more comfortable configuring my Sass workflow so compiled CSS always lands in the intended output folder
 - spend more time polishing accessibility details such as focus states and alt text
 
 ### Useful resources
@@ -80,7 +83,7 @@ In future projects, I want to:
 
 ## AI Collaboration
 
-I used Codex as a learning and refactoring assistant while working on this project. It helped me think through responsive card sizing, extract my color and layout values into `tokens.scss`, understand CSS features like `:focus-visible` and gradient text, and clean up this README so it matches the actual work shown in the git history.
+I used Codex as a learning and refactoring assistant while working on this project. It helped me think through responsive card sizing, extract my color and layout values into `_tokens.scss`, understand CSS features like `:focus-visible` and gradient text, reorganize the stylesheet into partials such as `_base.scss` and `_card.scss`, and keep this README aligned with the actual work shown in the git history.
 
 What worked well was keeping the questions focused and tackling one small styling problem at a time. The visual decisions still needed my own judgment, especially when choosing the final token values and deciding how polished I wanted the design details to feel.
 
@@ -91,4 +94,4 @@ What worked well was keeping the questions focused and tackling one small stylin
 
 ## Acknowledgments
 
-Thanks to Frontend Mentor for the challenge brief and starter files. This project was also a good reminder that even a small UI becomes easier to manage once the styles have a clear token system behind them.
+Thanks to Frontend Mentor for the challenge brief and starter files. This project was also a good reminder that even a small UI becomes easier to manage once the styles have a clear token system behind them and the SCSS files each have one clear responsibility.
