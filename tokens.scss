@@ -1,7 +1,14 @@
 :root {
   --color-blue: hsl(211, 100%, 56%);
+  --color-blue-300: hsl(211, 100%, 78%);
   --color-white: hsl(0, 0%, 100%);
   --color-grey-700: hsl(0, 0%, 20%);
   --color-grey-800: hsl(0, 0%, 12%);
   --color-grey-900: hsl(0, 0%, 8%);
+  --gradient-full-name: linear-gradient(
+    135deg,
+    var(--color-white) 0%,
+    var(--color-blue-300) 45%,
+    var(--color-blue) 100%
+  );
 }

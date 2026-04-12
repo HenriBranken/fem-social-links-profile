@@ -43,13 +43,21 @@ body {
   width: 6rem;
   margin-block-end: 1rem;
   border-radius: 50%;
+
+  filter: grayscale(0.45);
 }
 
 .full_name {
+  display: inline-block;
   font-size: 1.5rem;
   font-weight: 700;
   font-variant: small-caps;
-  text-shadow: 0 0 12px rgb(41 121 255 / 0.35);
+  background: var(--gradient-full-name);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  text-shadow: 0 0 12px rgb(41 121 255 / 0.25);
 }
 
 .location {

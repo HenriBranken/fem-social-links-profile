@@ -43,10 +43,17 @@ select {
 
 :root {
   --color-blue: hsl(211, 100%, 56%);
+  --color-blue-300: hsl(211, 100%, 78%);
   --color-white: hsl(0, 0%, 100%);
   --color-grey-700: hsl(0, 0%, 20%);
   --color-grey-800: hsl(0, 0%, 12%);
   --color-grey-900: hsl(0, 0%, 8%);
+  --gradient-full-name: linear-gradient(
+    135deg,
+    var(--color-white) 0%,
+    var(--color-blue-300) 45%,
+    var(--color-blue) 100%
+  );
 }
 
 body {
@@ -93,13 +100,20 @@ body::selection {
   width: 6rem;
   margin-block-end: 1rem;
   border-radius: 50%;
+  filter: grayscale(0.45);
 }
 
 .full_name {
+  display: inline-block;
   font-size: 1.5rem;
   font-weight: 700;
   font-variant: small-caps;
-  text-shadow: 0 0 12px rgba(41, 121, 255, 0.35);
+  background: var(--gradient-full-name);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  text-shadow: 0 0 12px rgba(41, 121, 255, 0.25);
 }
 
 .location {
