@@ -1,16 +1,9 @@
 @use "reset";
-
-:root {
-  --color-blue: hsl(211, 100%, 56%);
-  --color-white: hsl(0, 0%, 100%);
-  --color-grey-700: hsl(0, 0%, 20%);
-  --color-grey-800: hsl(0, 0%, 12%);
-  --color-grey-900: hsl(0, 0%, 8%);
-}
+@use "tokens";
 
 body {
   min-height: 100vh;
-  padding: 1.5rem;
+  // padding: 1.5rem;
   display: flex;
   place-items: center;
   font-family: "Inter", sans-serif;
@@ -28,11 +21,15 @@ body {
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  width: max-content;
-  padding-inline: 3rem;
+  width: 90%;
+  padding-inline: 1rem;
   margin-inline: auto;
-  background-color: rgb(71, 80, 88);
+  background-color: var(--color-grey-800);
   border-radius: 0.3rem;
+
+  @media (min-width: 400px) {
+        width: 22.5rem;
+  }
 }
 
 .user_profile {
@@ -85,13 +82,13 @@ body {
 
   &::before {
     content: "“";
-    top: -0.2em;
+    top: 0.1em;
     left: -0.05em;
   }
 
   &::after {
     content: "”";
-    right: -0.05em;
+    right: 0.05em;
     bottom: -0.45em;
   }
 }
@@ -129,6 +126,10 @@ body {
       transform: scale(1.03);
       font-size: 0.89rem;
       background-color: var(--color-blue);
+
+    &:hover .social_icon, &:focus-visible .social-icon {
+      transform: scale(1.03);
+    }
     }
   }
 }
@@ -138,4 +139,6 @@ body {
   height: auto;
   border-radius: 50%;
   flex-shrink: 0;
+
+  transition: transform 120ms ease-out;
 }

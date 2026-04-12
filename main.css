@@ -51,7 +51,6 @@ select {
 
 body {
   min-height: 100vh;
-  padding: 1.5rem;
   display: flex;
   place-items: center;
   font-family: "Inter", sans-serif;
@@ -71,12 +70,16 @@ body::selection {
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  width: -moz-max-content;
-  width: max-content;
-  padding-inline: 3rem;
+  width: 90%;
+  padding-inline: 1rem;
   margin-inline: auto;
-  background-color: rgb(71, 80, 88);
+  background-color: var(--color-grey-800);
   border-radius: 0.3rem;
+}
+@media (min-width: 400px) {
+  .portfolio_card {
+    width: 22.5rem;
+  }
 }
 
 .user_profile {
@@ -129,12 +132,12 @@ body::selection {
 }
 .description::before {
   content: "“";
-  top: -0.2em;
+  top: 0.1em;
   left: -0.05em;
 }
 .description::after {
   content: "”";
-  right: -0.05em;
+  right: 0.05em;
   bottom: -0.45em;
 }
 
@@ -166,10 +169,14 @@ body::selection {
   font-size: 0.89rem;
   background-color: var(--color-blue);
 }
+.link a:hover:hover .social_icon, .link a:hover:focus-visible .social-icon, .link a:focus-visible:hover .social_icon, .link a:focus-visible:focus-visible .social-icon {
+  transform: scale(1.03);
+}
 
 .social_icon {
   width: 1.7rem;
   height: auto;
   border-radius: 50%;
   flex-shrink: 0;
+  transition: transform 120ms ease-out;
 }/*# sourceMappingURL=main.css.map */
