@@ -23,7 +23,7 @@ Users should be able to:
 ### Links
 
 - Repository URL: [HenriBranken/fem-social-links-profile](https://github.com/HenriBranken/fem-social-links-profile)
-- Live Site URL: Not deployed yet
+- Live Site URL: [GitHub Pages](https://henribranken.github.io/fem-social-links-profile/)
 
 ## My process
 
