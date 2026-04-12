@@ -55,6 +55,9 @@ select {
   --font-size-md: 1rem;
   --font-size-lg: 1.5rem;
   --font-size-xl: 2rem;
+  --font-weight-regular: 400;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
   /* Spacing */
   --space-0: 0;
   --space-1: 0.25rem;
@@ -135,7 +138,7 @@ body::selection {
 .full_name {
   display: inline-block;
   font-size: var(--font-size-lg);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   font-variant: small-caps;
   background: var(--gradient-full-name);
   -webkit-background-clip: text;
@@ -148,7 +151,7 @@ body::selection {
 .location {
   color: var(--color-blue);
   font-size: var(--font-size-md);
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
 }
 .location::-moz-selection {
   background-color: var(--color-white);
@@ -161,7 +164,7 @@ body::selection {
   position: relative;
   padding-inline: var(--space-5);
   color: var(--color-white);
-  font-weight: 400;
+  font-weight: var(--font-weight-regular);
   text-align: center;
   font-style: italic;
 }
@@ -170,7 +173,7 @@ body::selection {
   color: hsla(211, 100%, 56%, 0.45);
   font-family: Georgia, serif;
   font-size: var(--font-size-xl);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   line-height: 1;
 }
 .description::before {
@@ -199,7 +202,7 @@ body::selection {
   padding: var(--space-4);
   border-radius: var(--radius-md);
   text-align: center;
-  font-weight: 400;
+  font-weight: var(--font-weight-regular);
   background-color: var(--color-grey-700);
   transition: transform 120ms ease-out, font-size 120ms ease-out, background-color 200ms ease 50ms;
 }
