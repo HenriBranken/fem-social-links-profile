@@ -8,6 +8,7 @@
 html {
   line-height: 1.5;
   -webkit-text-size-adjust: 100%;
+  font-size: 100%;
 }
 
 body,
@@ -78,7 +79,7 @@ select {
   --radius-round: 50%;
   /* Effects */
   --shadow-name-glow: 0 0 12px rgb(41 121 255 / 0.25);
-  --avatar-grayscale: 0.6;
+  --avatar-grayscale: 0.7;
   /* Gradients */
   --gradient-full-name: linear-gradient(
     135deg,

@@ -1,0 +1,14 @@
+body {
+  min-height: 100vh;
+  // padding: 1.5rem;
+  display: flex;
+  place-items: center;
+  font-family: "Inter", sans-serif;
+  font-size: var(--font-size-body);
+  color: var(--color-white);
+  background-color: var(--color-grey-900);
+
+  &::selection {
+    background-color: var(--color-blue);
+  }
+}
