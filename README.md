@@ -1,5 +1,7 @@
 # Frontend Mentor - Social links profile solution
 
+![Screenshot of my solution](screenshot.png)
+
 This is my solution to the [Social links profile challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/social-links-profile-UG32l9m6dQ). I used this project to practice building a small responsive profile card, polishing interaction states, and refactoring repeated values into reusable design tokens.
 
 ## Table of contents
